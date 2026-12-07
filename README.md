@@ -3,6 +3,10 @@
 Utilidades compartidas por los bots de Discord de GG Forge. Diseño y hoja de ruta en
 [ROADMAP-BOTS-GG-FORGE.md § 3b](../../ROADMAP-BOTS-GG-FORGE.md).
 
+Guías de la empresa (no son código):
+
+- [SEO de GG Forge y de sus productos](docs/seo.md): qué hacer para la web de la empresa y la lista completa para cada producto nuevo.
+
 | Módulo | Uso |
 |---|---|
 | `gg_forge_kit.config` | `require_env("X")`, `optional_env("X", "def")`, `load_json("config/x.json")` |
