@@ -55,7 +55,7 @@ Referencia que ya funciona: el repo [`web`](https://github.com/GG-Forge-Dev/web)
   - `DIRECTORIOS`: los directorios, que van solo en el `sameAs`.
 - Perfiles con el nombre «GG Forge» y enlace a la web: Instagram, Facebook, LinkedIn, YouTube y GitHub (organización y repos públicos).
 - Directorios de agencias: Clutch, GoodFirms y Crunchbase.
-- Páginas por sector (restaurantes y bares, tiendas y comercio, empresas de servicios) en los tres idiomas. Los textos están en `web/src/i18n/sectors/`; dicen qué podemos construir, nunca que ya hay clientes en ese sector.
+- Páginas por sector (14, de restaurantes a emprendedores) en los tres idiomas. Los textos están en `web/src/i18n/sectors/`; dicen qué podemos construir, nunca que ya hay clientes en ese sector.
 - Perfil de Empresa de Google: creado como empresa con zona de servicio, sin local. Queda sin verificar porque Google solo ofrece verificar con video y la empresa no tiene sede física.
 
 ### Mantenimiento
@@ -68,7 +68,7 @@ Referencia que ya funciona: el repo [`web`](https://github.com/GG-Forge-Dev/web)
 | Al publicarse un directorio nuevo | Añadir su URL a `DIRECTORIOS`. |
 | Con cada cliente real | Pedirle una reseña en Clutch, GoodFirms o Google. Con su permiso: el caso en el portafolio de los directorios y en la web. |
 | Con cada producto nuevo | Su ficha en gg-forge.com (paso 2 de la sección 4). |
-| Con cada sector nuevo | Su página en `web/src/i18n/sectors/` (es, en y pt), solo si aporta algo que las otras no dicen. |
+| Con cada sector nuevo | Su página en `web/src/i18n/sectors/` (es, en y pt), solo si aporta algo que las otras no dicen (una prueba falla si repite un problema). Antes, mirar programas del sector y las quejas de sus usuarios; lo que dependa de terceros (Booking, WhatsApp, normas de cada país) se dice como es, sin prometerlo. |
 | Cada mes | La revisión de búsqueda con IA (sección 7) con las búsquedas de la marca y de «fábrica de software». |
 
 **No hacer:** crear perfiles duplicados (si ya existe uno, se edita) ni pagar verificaciones sin preguntar.
