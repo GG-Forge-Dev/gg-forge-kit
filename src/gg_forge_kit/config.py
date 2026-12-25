@@ -3,7 +3,7 @@ from __future__ import annotations
 import json
 import os
 from pathlib import Path
-from typing import Any
+from typing import Any, overload
 
 from dotenv import load_dotenv
 
@@ -18,6 +18,10 @@ def require_env(name: str) -> str:
     return value
 
 
+@overload
+def optional_env(name: str, default: str) -> str: ...
+@overload
+def optional_env(name: str, default: str | None = None) -> str | None: ...
 def optional_env(name: str, default: str | None = None) -> str | None:
     """Devuelve la variable de entorno, o `default` si falta o está vacía."""
     value = os.getenv(name)

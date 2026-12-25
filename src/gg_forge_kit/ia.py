@@ -184,9 +184,9 @@ class ClienteIA:
         """Construye la cadena con los proveedores que tienen API key, en el orden de `IA_ORDEN`."""
         disponibles: dict[str, Any] = {}
         if key := optional_env("ANTHROPIC_API_KEY"):
-            disponibles["claude"] = lambda: ClaudeProveedor(key, optional_env("IA_MODELO_CLAUDE", DEFAULT_CLAUDE_MODEL) or DEFAULT_CLAUDE_MODEL)
+            disponibles["claude"] = lambda: ClaudeProveedor(key, optional_env("IA_MODELO_CLAUDE", DEFAULT_CLAUDE_MODEL))
         if key_g := optional_env("GEMINI_API_KEY"):
-            disponibles["gemini"] = lambda: GeminiProveedor(key_g, optional_env("IA_MODELO_GEMINI", DEFAULT_GEMINI_MODEL) or DEFAULT_GEMINI_MODEL)
+            disponibles["gemini"] = lambda: GeminiProveedor(key_g, optional_env("IA_MODELO_GEMINI", DEFAULT_GEMINI_MODEL))
         key_o, modelo_o = optional_env("OPENAI_API_KEY"), optional_env("IA_MODELO_OPENAI")
         if key_o and modelo_o:
             disponibles["openai"] = lambda: OpenAIProveedor(key_o, modelo_o)

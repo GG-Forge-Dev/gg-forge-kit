@@ -64,7 +64,7 @@ class EmailAlerter:
         return cls(
             api_key,
             recipients,
-            sender=optional_env("ALERTAS_REMITENTE", DEFAULT_SENDER) or DEFAULT_SENDER,
+            sender=optional_env("ALERTAS_REMITENTE", DEFAULT_SENDER),
             bot_name=bot_name,
             post=post,
         )
